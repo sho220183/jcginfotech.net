@@ -2054,7 +2054,6 @@ body > footer {
    ════════════════════════════════════════════════════════════ */
 
 #portafolio {
-  padding: var(--space-section) 0;
   position: relative;
   overflow: hidden;
 }
