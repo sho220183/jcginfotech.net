@@ -160,6 +160,7 @@
       <li><a href="#servicios">Servicios</a></li>
       <li><a href="#proceso">Proceso</a></li>
       <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#portafolio">Portafolio</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
 
@@ -550,11 +551,312 @@
   </section>
 
   <!-- ════════════════════════════════
+       PORTAFOLIO
+       ════════════════════════════════ -->
+  <section id="portafolio" aria-labelledby="portafolio-heading">
+    <div class="container">
+      <div class="portafolio-header fade-up">
+        <p class="section-tag">// 05 — Proyectos</p>
+        <h2 id="portafolio-heading" class="section-title">Casos de<br>éxito reales</h2>
+        <p class="section-sub">
+          Proyectos completados para clientes en Paraguay — infraestructura, software y seguridad.
+        </p>
+      </div>
+
+      <!-- Filtros de categoría -->
+      <div class="portafolio-filters fade-up" role="group" aria-label="Filtrar proyectos por categoría">
+        <button class="pf-btn active" data-filter="all">Todos</button>
+        <button class="pf-btn" data-filter="infra">Redes &amp; Infra</button>
+        <button class="pf-btn" data-filter="software">Software</button>
+        <button class="pf-btn" data-filter="seguridad">Seguridad</button>
+        <button class="pf-btn" data-filter="cloud">Cloud &amp; Servers</button>
+      </div>
+
+      <div class="portafolio-grid">
+
+        <!-- 1 — Calificame SaaS -->
+        <article class="pcase fade-up" data-cat="software" aria-label="Proyecto Calificame">
+          <div class="pcase-header">
+            <span class="pcase-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+            </span>
+            <div class="pcase-meta">
+              <span class="pcase-cat">Software · SaaS</span>
+              <span class="pcase-year">2024</span>
+            </div>
+          </div>
+          <h3 class="pcase-title">Calificame.com.py</h3>
+          <p class="pcase-sub">Plataforma SaaS de gestión de reseñas para negocios locales mediante tótems QR</p>
+          <div class="pcase-body">
+            <div class="pcase-challenge">
+              <span class="pcase-label">Desafío</span>
+              <p>Los negocios perdían oportunidades de Google Reviews por no tener un canal de captura de feedback en el momento de la experiencia.</p>
+            </div>
+            <div class="pcase-solution">
+              <span class="pcase-label">Solución</span>
+              <p>Sistema multitenant con panel admin y panel comercio. El cliente escanea el QR, responde encuesta de satisfacción y es redirigido a Google Reviews si la calificación es positiva, o a un canal privado si es negativa — protegiendo la reputación online.</p>
+            </div>
+          </div>
+          <div class="pcase-stack">
+            <span class="pcase-tag">React / Vite</span>
+            <span class="pcase-tag">Supabase</span>
+            <span class="pcase-tag">Netlify</span>
+            <span class="pcase-tag">QR dinámico</span>
+          </div>
+          <a href="https://calificame.com.py" target="_blank" rel="noopener noreferrer" class="pcase-link" aria-label="Ver Calificame en producción">
+            Ver en producción <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <!-- 2 — Sistema Tickets JCG -->
+        <article class="pcase fade-up" data-cat="software" aria-label="Proyecto Sistema de Tickets">
+          <div class="pcase-header">
+            <span class="pcase-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>
+                <path d="M8 14h4M8 18h8"/>
+              </svg>
+            </span>
+            <div class="pcase-meta">
+              <span class="pcase-cat">Software · Interno</span>
+              <span class="pcase-year">2024</span>
+            </div>
+          </div>
+          <h3 class="pcase-title">Sistema de Tickets e Inventario</h3>
+          <p class="pcase-sub">Plataforma interna para gestión de incidentes técnicos y control de stock</p>
+          <div class="pcase-body">
+            <div class="pcase-challenge">
+              <span class="pcase-label">Desafío</span>
+              <p>JCG necesitaba centralizar el seguimiento de incidentes de clientes y el inventario de equipos, reemplazando hojas de cálculo dispersas.</p>
+            </div>
+            <div class="pcase-solution">
+              <span class="pcase-label">Solución</span>
+              <p>Aplicación web propia con flujo de tickets integrado al procedimiento PRO-TI-001, módulo de inventario con altas/bajas, y trazabilidad completa de equipos por cliente y ubicación.</p>
+            </div>
+          </div>
+          <div class="pcase-stack">
+            <span class="pcase-tag">React / Vite</span>
+            <span class="pcase-tag">Supabase</span>
+            <span class="pcase-tag">PRO-TI-001</span>
+          </div>
+        </article>
+
+        <!-- 3 — ONYX Active Directory -->
+        <article class="pcase fade-up" data-cat="cloud" aria-label="Proyecto ONYX Active Directory">
+          <div class="pcase-header">
+            <span class="pcase-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+                <path d="M5.5 5.5l1.5 1.5M17 17l1.5 1.5"/>
+              </svg>
+            </span>
+            <div class="pcase-meta">
+              <span class="pcase-cat">Cloud · Windows Server</span>
+              <span class="pcase-year">2024</span>
+            </div>
+          </div>
+          <h3 class="pcase-title">Recuperación AD — ONYX.COM</h3>
+          <p class="pcase-sub">Diagnóstico y restauración completa de Active Directory tras falla crítica de replicación</p>
+          <div class="pcase-body">
+            <div class="pcase-challenge">
+              <span class="pcase-label">Desafío</span>
+              <p>El dominio ONYX.COM presentaba un DC obsoleto sin replicar por más de 1.057 días, pool de RIDs agotado, SYSVOL sin sincronizar y roles FSMO en estado inconsistente — con riesgo de pérdida total del directorio.</p>
+            </div>
+            <div class="pcase-solution">
+              <span class="pcase-label">Solución</span>
+              <p>Seize de los 5 roles FSMO mediante ntdsutil, limpieza de metadata del DC obsoleto (192.168.1.2), reparación del SYSVOL con DFS-R, restauración del pool de RIDs y validación completa de replicación entre controladores.</p>
+            </div>
+          </div>
+          <div class="pcase-stack">
+            <span class="pcase-tag">Windows Server AD</span>
+            <span class="pcase-tag">ntdsutil</span>
+            <span class="pcase-tag">FSMO Seize</span>
+            <span class="pcase-tag">DFS-R</span>
+          </div>
+        </article>
+
+        <!-- 4 — PLG Certificación de Red -->
+        <article class="pcase fade-up" data-cat="infra" aria-label="Proyecto PLG Certificación de Red">
+          <div class="pcase-header">
+            <span class="pcase-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="6" width="20" height="12" rx="2"/>
+                <path d="M6 10h.01M6 14h.01M12 10h4M12 14h4"/>
+              </svg>
+            </span>
+            <div class="pcase-meta">
+              <span class="pcase-cat">Redes · Certificación</span>
+              <span class="pcase-year">2024</span>
+            </div>
+          </div>
+          <h3 class="pcase-title">Certificación de Red — Paseo La Galería</h3>
+          <p class="pcase-sub">Certificación de puntos de red para cajeros automáticos y sistema de parking de un centro comercial</p>
+          <div class="pcase-body">
+            <div class="pcase-challenge">
+              <span class="pcase-label">Desafío</span>
+              <p>Paseo La Galería requería la certificación de todos los puntos de red críticos (cajeros y entradas/salidas de parking) para validar el cumplimiento de estándares de conectividad ante el proveedor de servicio.</p>
+            </div>
+            <div class="pcase-solution">
+              <span class="pcase-label">Solución</span>
+              <p>Relevamiento y certificación completa con equipo Wanlutech E90, documentación de resultados por punto, identificación y corrección de fallas de enlace, y entrega de informe técnico con trazas de cada circuito certificado.</p>
+            </div>
+          </div>
+          <div class="pcase-stack">
+            <span class="pcase-tag">Wanlutech E90</span>
+            <span class="pcase-tag">Cableado estructurado</span>
+            <span class="pcase-tag">Certificación</span>
+          </div>
+        </article>
+
+        <!-- 5 — Genetec Security Center -->
+        <article class="pcase fade-up" data-cat="seguridad" aria-label="Proyecto Genetec Security Center">
+          <div class="pcase-header">
+            <span class="pcase-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </span>
+            <div class="pcase-meta">
+              <span class="pcase-cat">Seguridad · CCTV</span>
+              <span class="pcase-year">2024</span>
+            </div>
+          </div>
+          <h3 class="pcase-title">Genetec Security Center — 1.000 cámaras</h3>
+          <p class="pcase-sub">Actualización y administración de plataforma de videovigilancia IP a gran escala</p>
+          <div class="pcase-body">
+            <div class="pcase-challenge">
+              <span class="pcase-label">Desafío</span>
+              <p>Sistema de videovigilancia con más de 1.000 cámaras IP requería actualización de la plataforma Genetec Security Center, gestión de múltiples Archivers y servidores de grabación HPE Apollo con alta disponibilidad.</p>
+            </div>
+            <div class="pcase-solution">
+              <span class="pcase-label">Solución</span>
+              <p>Actualización del ecosistema Genetec con configuración de Archivers primario y failover (SRVARCHIVERFAIL), servidores HPE Apollo con iLO 4 y Smart Array RAID, acceso seguro vía FortiGate en puerto 33001, y gestión continua del sistema.</p>
+            </div>
+          </div>
+          <div class="pcase-stack">
+            <span class="pcase-tag">Genetec SC</span>
+            <span class="pcase-tag">HPE Apollo</span>
+            <span class="pcase-tag">FortiGate</span>
+            <span class="pcase-tag">1.000+ cámaras</span>
+          </div>
+        </article>
+
+        <!-- 6 — CosmosPark Infraestructura -->
+        <article class="pcase fade-up" data-cat="infra" aria-label="Proyecto CosmosPark">
+          <div class="pcase-header">
+            <span class="pcase-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </span>
+            <div class="pcase-meta">
+              <span class="pcase-cat">Redes · Entretenimiento</span>
+              <span class="pcase-year">2023</span>
+            </div>
+          </div>
+          <h3 class="pcase-title">Infraestructura de Red — CosmosPark</h3>
+          <p class="pcase-sub">Diseño e implementación de red para parque de entretenimiento con sistema cashless Sacoa</p>
+          <div class="pcase-body">
+            <div class="pcase-challenge">
+              <span class="pcase-label">Desafío</span>
+              <p>CosmosPark necesitaba una infraestructura de red confiable para soportar el sistema de pagos cashless Sacoa, garantizando disponibilidad continua para las terminales de juego y el flujo de transacciones.</p>
+            </div>
+            <div class="pcase-solution">
+              <span class="pcase-label">Solución</span>
+              <p>Planificación y despliegue de infraestructura de red con redundancia, integración con el sistema Sacoa Cashless System, segmentación por VLANs para separar el tráfico de juego del administrativo, y documentación completa del tendido.</p>
+            </div>
+          </div>
+          <div class="pcase-stack">
+            <span class="pcase-tag">Networking</span>
+            <span class="pcase-tag">Sacoa Cashless</span>
+            <span class="pcase-tag">VLANs</span>
+          </div>
+        </article>
+
+        <!-- 7 — Zabbix Monitoreo -->
+        <article class="pcase fade-up" data-cat="cloud" aria-label="Proyecto Zabbix Monitoreo">
+          <div class="pcase-header">
+            <span class="pcase-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+              </svg>
+            </span>
+            <div class="pcase-meta">
+              <span class="pcase-cat">Cloud · Monitoreo</span>
+              <span class="pcase-year">2024</span>
+            </div>
+          </div>
+          <h3 class="pcase-title">Zabbix — Monitoreo de Infraestructura</h3>
+          <p class="pcase-sub">Implementación de plataforma de monitoreo centralizado para múltiples clientes</p>
+          <div class="pcase-body">
+            <div class="pcase-challenge">
+              <span class="pcase-label">Desafío</span>
+              <p>Clientes sin visibilidad proactiva de su infraestructura, enterándose de las fallas solo cuando los usuarios reportaban problemas — sin métricas, sin alertas, sin historial.</p>
+            </div>
+            <div class="pcase-solution">
+              <span class="pcase-label">Solución</span>
+              <p>Despliegue de Zabbix con templates para switches, servidores, servicios críticos y UPS. Configuración de alertas por umbrales, dashboards por cliente y notificaciones automáticas — pasando de reacción a detección proactiva.</p>
+            </div>
+          </div>
+          <div class="pcase-stack">
+            <span class="pcase-tag">Zabbix</span>
+            <span class="pcase-tag">SNMP</span>
+            <span class="pcase-tag">Linux</span>
+            <span class="pcase-tag">Alertas</span>
+          </div>
+        </article>
+
+        <!-- 8 — ZKTeco ZKBioSecurity -->
+        <article class="pcase fade-up" data-cat="seguridad" aria-label="Proyecto ZKTeco Control de Acceso">
+          <div class="pcase-header">
+            <span class="pcase-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </span>
+            <div class="pcase-meta">
+              <span class="pcase-cat">Seguridad · Acceso</span>
+              <span class="pcase-year">2024</span>
+            </div>
+          </div>
+          <h3 class="pcase-title">ZKBioSecurity — Control de Acceso PLG</h3>
+          <p class="pcase-sub">Configuración y administración de control de acceso biométrico para torres de oficinas</p>
+          <div class="pcase-body">
+            <div class="pcase-challenge">
+              <span class="pcase-label">Desafío</span>
+              <p>Paseo La Galería necesitaba controlar el acceso a múltiples zonas restringidas (Hotel Suites PLG, Torres T1/T2) con diferentes niveles de permisos por perfil de operador.</p>
+            </div>
+            <div class="pcase-solution">
+              <span class="pcase-label">Solución</span>
+              <p>Implementación del sistema ZKTeco ZKBioSecurity con definición de zonas, perfiles de operador con restricciones por oficina, lectores biométricos y de tarjeta, e integración con la infraestructura de red existente del complejo.</p>
+            </div>
+          </div>
+          <div class="pcase-stack">
+            <span class="pcase-tag">ZKBioSecurity</span>
+            <span class="pcase-tag">Biometría</span>
+            <span class="pcase-tag">Control de acceso</span>
+          </div>
+        </article>
+
+      </div><!-- /portafolio-grid -->
+
+      <div class="portafolio-cta fade-up">
+        <p class="portafolio-cta__text">¿Tenés un proyecto similar? Hablemos.</p>
+        <a href="#contacto" class="btn-primary" data-track="cta_click" data-track-location="portafolio" data-track-cta="contactar_portafolio">Consultar mi proyecto</a>
+      </div>
+
+    </div><!-- /container -->
+  </section>
+
+  <!-- ════════════════════════════════
        CONTACTO
        ════════════════════════════════ -->
   <section id="contacto" aria-labelledby="contacto-heading">
     <div class="contacto-header fade-up">
-      <p class="section-tag">// 04 — Contacto</p>
+      <p class="section-tag">// 06 — Contacto</p>
       <h2 id="contacto-heading" class="section-title">¿Listo para dar el<br>siguiente paso?</h2>
       <p class="section-sub">
         Contanos tu reto tecnológico. Te respondemos en menos de 24 horas con una propuesta sin compromisos.
@@ -712,6 +1014,7 @@
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#proceso">Proceso</a></li>
         <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
 

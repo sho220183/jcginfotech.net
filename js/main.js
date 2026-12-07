@@ -187,4 +187,30 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* ── Portafolio — filtros de categoría ── */
+  const pfBtns  = document.querySelectorAll('.pf-btn');
+  const pcases  = document.querySelectorAll('.pcase');
+
+  if (pfBtns.length && pcases.length) {
+    pfBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+
+        // actualizar botón activo
+        pfBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        // mostrar/ocultar cards con transición
+        pcases.forEach(card => {
+          const match = filter === 'all' || card.dataset.cat === filter;
+          if (match) {
+            card.classList.remove('pf-hidden');
+          } else {
+            card.classList.add('pf-hidden');
+          }
+        });
+      });
+    });
+  }
+
 });

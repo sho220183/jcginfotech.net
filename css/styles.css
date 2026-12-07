@@ -2047,3 +2047,302 @@ body > footer {
     height: 54px;
   }
 }
+
+
+/* ════════════════════════════════════════════════════════════
+   PORTAFOLIO — Casos de éxito
+   ════════════════════════════════════════════════════════════ */
+
+#portafolio {
+  padding: var(--space-section) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Orb de fondo sutil */
+#portafolio::before {
+  content: '';
+  position: absolute;
+  top: 20%;
+  right: -10%;
+  width: 50vw;
+  height: 50vw;
+  background: radial-gradient(circle, rgba(0,210,180,0.04) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.portafolio-header {
+  margin-bottom: 3rem;
+}
+
+/* ── Filtros ── */
+.portafolio-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 3rem;
+}
+
+.pf-btn {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  background: transparent;
+  border: 1px solid var(--color-border);
+  padding: 0.5rem 1.1rem;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: color var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.pf-btn:hover {
+  color: var(--color-cyan);
+  border-color: var(--color-cyan);
+}
+
+.pf-btn.active {
+  color: var(--color-black);
+  background: var(--color-cyan);
+  border-color: var(--color-cyan);
+}
+
+/* ── Grid de casos ── */
+.portafolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+/* ── Card de caso ── */
+.pcase {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: border-color var(--transition-normal), transform var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Línea de acento superior */
+.pcase::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-cyan) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+}
+
+.pcase:hover::before {
+  opacity: 1;
+}
+
+.pcase:hover {
+  border-color: rgba(var(--color-border-rgb), 0.4);
+  transform: translateY(-3px);
+}
+
+/* hidden para filtros */
+.pcase.pf-hidden {
+  display: none;
+}
+
+/* ── Header del card ── */
+.pcase-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.pcase-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-cyan);
+  background: var(--color-cyan-dim);
+}
+
+.pcase-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.pcase-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+}
+
+.pcase-cat {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-cyan);
+}
+
+.pcase-year {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--color-muted);
+}
+
+/* ── Título y subtítulo ── */
+.pcase-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-white);
+  line-height: 1.3;
+  margin: 0;
+}
+
+.pcase-sub {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ── Cuerpo: desafío y solución ── */
+.pcase-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  flex: 1;
+}
+
+.pcase-challenge,
+.pcase-solution {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.pcase-label {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-cyan);
+}
+
+.pcase-challenge p,
+.pcase-solution p {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Separador visual entre challenge y solution */
+.pcase-solution {
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--color-border);
+}
+
+/* ── Stack de tecnologías ── */
+.pcase-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.pcase-tag {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  color: var(--color-muted);
+  background: var(--color-cyan-dim);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.25rem 0.6rem;
+}
+
+/* ── Link a producción ── */
+.pcase-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--color-cyan);
+  text-decoration: none;
+  transition: gap var(--transition-fast), opacity var(--transition-fast);
+  margin-top: 0.4rem;
+  width: fit-content;
+}
+
+.pcase-link:hover {
+  gap: 0.65rem;
+  opacity: 0.85;
+}
+
+/* ── CTA inferior ── */
+.portafolio-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1.4rem;
+  text-align: center;
+  padding: 3rem 2rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-card-bg);
+}
+
+.portafolio-cta__text {
+  font-size: 1.1rem;
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin: 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .portafolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portafolio-filters {
+    gap: 0.5rem;
+  }
+
+  .pf-btn {
+    font-size: 0.65rem;
+    padding: 0.45rem 0.9rem;
+  }
+}
+
+/* ── Modo claro ── */
+[data-theme="light"] .pcase {
+  background: rgba(255,255,255,0.75);
+}
+
+[data-theme="light"] .pcase-icon {
+  background: rgba(0,117,99,0.07);
+}
+
+[data-theme="light"] .portafolio-cta {
+  background: rgba(255,255,255,0.75);
+}
