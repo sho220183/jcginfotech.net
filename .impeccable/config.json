@@ -58,6 +58,13 @@
         "files": ["index.html"],
         "createdAt": "2026-12-08T18:08:00.000Z",
         "reason": "Tres casos: marquee-wrap (decorativo aria-hidden), #proceso (hereda padding de section base via CSS cascade), process-visual (flex-centrado con SVG decorativo sin texto). Todos son falsos positivos verificados."
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": ["privacidad.html", "terminos.html"],
+        "createdAt": "2026-12-08T18:30:00.000Z",
+        "reason": "Etiqueta '// Legal' sobre <h1> sigue el mismo sistema de nomenclatura Space Mono aprobado que las secciones de index.html — identidad de marca deliberada"
       }
     ]
   }
