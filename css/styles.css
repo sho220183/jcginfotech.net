@@ -1538,6 +1538,24 @@ body > footer {
   letter-spacing: 0.05em;
 }
 
+.footer-legal {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.05em;
+  color: var(--color-muted);
+}
+
+.footer-legal a {
+  color: var(--color-muted);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.footer-legal a:hover { color: var(--color-cyan); }
+
 /* ══════════════════════════════════
    RESPONSIVE
    ══════════════════════════════════ */

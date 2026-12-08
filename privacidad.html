@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Política de Privacidad de JCG InfraTech — cómo recolectamos, usamos y protegemos tus datos personales." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://jcginfotech.net.py/privacidad.html" />
+  <title>Política de Privacidad — JCG InfraTech</title>
+
+  <!-- Favicons -->
+  <link rel="icon" href="img/favicon.ico?v=20261020" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg?v=20261020" />
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png?v=20261020" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&family=Space+Mono&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ── Tokens (subset) ── */
+    :root {
+      --color-black:   #0a1628;
+      --color-dark:    #0f1e33;
+      --color-panel:   #162440;
+      --color-border:  rgba(0,210,180,.15);
+      --color-cyan:    #00d2b4;
+      --color-white:   #e8edf2;
+      --color-muted:   #9db5cc;
+      --font-display:  'Syne', sans-serif;
+      --font-body:     'DM Sans', sans-serif;
+      --font-mono:     'Space Mono', monospace;
+      --page-padding:  5%;
+      --radius-md:     6px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--color-black);
+      color: var(--color-white);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Nav ── */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10,22,40,.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--color-border);
+      padding: 1rem var(--page-padding);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .site-nav__logo {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-white);
+      text-decoration: none;
+      letter-spacing: .02em;
+    }
+
+    .site-nav__logo span { color: var(--color-cyan); }
+
+    .site-nav__back {
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      color: var(--color-cyan);
+      text-decoration: none;
+      letter-spacing: .05em;
+      transition: opacity .2s ease;
+    }
+
+    .site-nav__back:hover { opacity: .7; }
+
+    /* ── Layout ── */
+    .legal-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 5rem var(--page-padding) 7rem;
+    }
+
+    /* ── Header ── */
+    .legal-header {
+      border-bottom: 1px solid var(--color-border);
+      padding-bottom: 2.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .legal-tag {
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--color-cyan);
+      display: block;
+      margin-bottom: .9rem;
+    }
+
+    .legal-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 700;
+      color: var(--color-white);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+
+    .legal-meta {
+      font-size: .85rem;
+      color: var(--color-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem 1.4rem;
+    }
+
+    /* ── Sections ── */
+    .legal-section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--color-white);
+      margin-bottom: .9rem;
+      padding-top: .5rem;
+    }
+
+    h2::before {
+      content: attr(data-num) ' — ';
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      color: var(--color-cyan);
+      letter-spacing: .08em;
+      display: block;
+      margin-bottom: .3rem;
+    }
+
+    p {
+      color: var(--color-muted);
+      margin-bottom: .9rem;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      color: var(--color-muted);
+      padding-left: 1.4rem;
+      margin-bottom: .9rem;
+    }
+
+    li { margin-bottom: .4rem; }
+
+    strong { color: var(--color-white); font-weight: 500; }
+
+    a {
+      color: var(--color-cyan);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(0,210,180,.3);
+      transition: border-color .2s ease;
+    }
+
+    a:hover { border-color: var(--color-cyan); }
+
+    /* ── Highlight box ── */
+    .legal-box {
+      background: var(--color-panel);
+      border: 1px solid var(--color-border);
+      border-left: 3px solid var(--color-cyan);
+      border-radius: var(--radius-md);
+      padding: 1.2rem 1.4rem;
+      margin-bottom: 2rem;
+    }
+
+    .legal-box p { margin-bottom: 0; color: var(--color-white); font-size: .9rem; }
+
+    /* ── Tabla de datos ── */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 1.2rem;
+      font-size: .88rem;
+    }
+
+    .data-table th {
+      text-align: left;
+      font-family: var(--font-mono);
+      font-size: .68rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--color-cyan);
+      padding: .6rem .8rem;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .data-table td {
+      color: var(--color-muted);
+      padding: .7rem .8rem;
+      border-bottom: 1px solid rgba(0,210,180,.06);
+      vertical-align: top;
+    }
+
+    .data-table tr:last-child td { border-bottom: none; }
+
+    /* ── Footer legal ── */
+    .legal-footer {
+      margin-top: 5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--color-border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .legal-footer p {
+      font-size: .78rem;
+      color: var(--color-muted);
+      margin: 0;
+    }
+
+    .legal-footer-links { display: flex; gap: 1.4rem; }
+
+    .legal-footer-links a {
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      letter-spacing: .04em;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      .data-table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Navegación de página legal">
+    <a href="/" class="site-nav__logo">JCG <span>InfraTech</span></a>
+    <a href="/#contacto" class="site-nav__back">← Volver al sitio</a>
+  </nav>
+
+  <main>
+    <div class="legal-wrap">
+
+      <header class="legal-header">
+        <span class="legal-tag">// Legal</span>
+        <h1 class="legal-title">Política de Privacidad</h1>
+        <div class="legal-meta">
+          <span>Vigente desde: 8 de diciembre de 2026</span>
+          <span>Última actualización: 8 de diciembre de 2026</span>
+          <span>Responsable: JCG InfraTech</span>
+        </div>
+      </header>
+
+      <div class="legal-box">
+        <p>Esta política explica de forma clara y en lenguaje accesible qué datos recolectamos cuando usás nuestro sitio, para qué los usamos, con quién los compartimos y cuáles son tus derechos. Fue redactada en cumplimiento de la <strong>Ley 1682/2001</strong> de protección de datos personales de la República del Paraguay y su modificatoria <strong>Ley 1969/2002</strong>.</p>
+      </div>
+
+      <!-- 1 -->
+      <section class="legal-section">
+        <h2 data-num="01">Responsable del tratamiento de datos</h2>
+        <p>El responsable del tratamiento de los datos personales recolectados a través de este sitio web es:</p>
+        <ul>
+          <li><strong>Denominación:</strong> JCG InfraTech</li>
+          <li><strong>Domicilio:</strong> Juan de Salazar y Espinoza 318, Lambaré, Departamento Central, Paraguay</li>
+          <li><strong>Correo electrónico de contacto:</strong> <a href="mailto:jguerrero@jcginfotech.net.py">jguerrero@jcginfotech.net.py</a></li>
+          <li><strong>Teléfono:</strong> <a href="tel:+595981575856">+595 981 575 856</a></li>
+        </ul>
+      </section>
+
+      <!-- 2 -->
+      <section class="legal-section">
+        <h2 data-num="02">Qué datos recolectamos y cómo</h2>
+        <p>Solo recolectamos datos que vos mismo/a nos proporcionás voluntariamente a través del formulario de contacto de este sitio. No usamos cookies de rastreo, ni scripts de terceros que recojan datos en segundo plano.</p>
+
+        <table class="data-table" aria-label="Detalle de datos recolectados">
+          <thead>
+            <tr>
+              <th>Dato</th>
+              <th>Obligatorio</th>
+              <th>Para qué se usa</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Nombre</strong></td>
+              <td>Sí</td>
+              <td>Identificarte en nuestra respuesta</td>
+            </tr>
+            <tr>
+              <td><strong>Correo electrónico</strong></td>
+              <td>Sí</td>
+              <td>Responderte la consulta</td>
+            </tr>
+            <tr>
+              <td><strong>Empresa</strong></td>
+              <td>No</td>
+              <td>Entender el contexto de tu consulta</td>
+            </tr>
+            <tr>
+              <td><strong>Servicio de interés</strong></td>
+              <td>No</td>
+              <td>Derivar tu consulta al área correcta</td>
+            </tr>
+            <tr>
+              <td><strong>Mensaje</strong></td>
+              <td>No</td>
+              <td>Entender tu necesidad en detalle</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>El formulario es procesado por <strong>Formspree</strong> (formspree.io), un servicio externo de envío de formularios. Los datos se transmiten mediante HTTPS cifrado y se almacenan en los servidores de Formspree únicamente el tiempo necesario para la entrega del mensaje.</p>
+      </section>
+
+      <!-- 3 -->
+      <section class="legal-section">
+        <h2 data-num="03">Base legal del tratamiento</h2>
+        <p>El tratamiento de tus datos personales está basado en:</p>
+        <ul>
+          <li><strong>Tu consentimiento libre e informado</strong> al completar y enviar el formulario de contacto (art. 4, Ley 1682/2001).</li>
+          <li>El <strong>interés legítimo</strong> de responder a tu consulta comercial o técnica.</li>
+        </ul>
+        <p>No recolectamos ni tratamos datos sensibles (salud, origen étnico, opiniones políticas, afiliación religiosa, datos biométricos) según la definición del artículo 4 de la Ley 1682/2001.</p>
+      </section>
+
+      <!-- 4 -->
+      <section class="legal-section">
+        <h2 data-num="04">Finalidad del tratamiento</h2>
+        <p>Los datos recolectados se usan exclusivamente para:</p>
+        <ul>
+          <li>Responder tu consulta o solicitud de información sobre nuestros servicios.</li>
+          <li>Coordinar una reunión o visita técnica si así lo solicités.</li>
+          <li>Enviar presupuestos o propuestas técnicas cuando corresponda.</li>
+        </ul>
+        <p><strong>No utilizamos tus datos para marketing masivo, ni los vendemos, cedemos ni transferimos a terceros</strong>, salvo los estrictamente necesarios para prestar el servicio (Formspree como procesador técnico, según lo indicado en la sección 2).</p>
+      </section>
+
+      <!-- 5 -->
+      <section class="legal-section">
+        <h2 data-num="05">Conservación de los datos</h2>
+        <p>Conservamos la información de contacto durante el tiempo necesario para gestionar tu consulta y, en caso de convertirse en una relación comercial, durante el plazo que establezca esa relación más el período de prescripción legal aplicable en Paraguay (5 años para obligaciones civiles, según el Código Civil paraguayo).</p>
+        <p>Una vez vencido el plazo, los datos son eliminados o anonimizados de forma irreversible.</p>
+      </section>
+
+      <!-- 6 -->
+      <section class="legal-section">
+        <h2 data-num="06">Tus derechos</h2>
+        <p>De acuerdo con la <strong>Ley 1682/2001</strong> y la <strong>Ley 6534/2020</strong>, tenés derecho a:</p>
+        <ul>
+          <li><strong>Acceso:</strong> saber qué datos tuyos tenemos almacenados.</li>
+          <li><strong>Rectificación:</strong> corregir datos inexactos o incompletos.</li>
+          <li><strong>Cancelación (supresión):</strong> solicitar la eliminación de tus datos cuando ya no sean necesarios para la finalidad con la que fueron recolectados.</li>
+          <li><strong>Oposición:</strong> oponerte al tratamiento de tus datos en determinadas circunstancias.</li>
+        </ul>
+        <p>Para ejercer cualquiera de estos derechos, escribinos a <a href="mailto:jguerrero@jcginfotech.net.py">jguerrero@jcginfotech.net.py</a> indicando tu nombre, el derecho que querés ejercer y una descripción breve de tu solicitud. Responderemos en un plazo máximo de <strong>15 días hábiles</strong>.</p>
+      </section>
+
+      <!-- 7 -->
+      <section class="legal-section">
+        <h2 data-num="07">Seguridad de la información</h2>
+        <p>Adoptamos medidas técnicas y organizativas razonables para proteger tus datos contra accesos no autorizados, pérdida, alteración o divulgación, incluyendo:</p>
+        <ul>
+          <li>Transmisión cifrada mediante HTTPS (TLS 1.2+) en todo el sitio.</li>
+          <li>Acceso restringido a los datos de contacto solo al personal autorizado de JCG InfraTech.</li>
+          <li>Uso de proveedores de servicios con políticas de seguridad documentadas (Formspree, Netlify).</li>
+        </ul>
+      </section>
+
+      <!-- 8 -->
+      <section class="legal-section">
+        <h2 data-num="08">Cookies y tecnologías de rastreo</h2>
+        <p>Este sitio <strong>no utiliza cookies propias ni de terceros</strong> para rastreo publicitario o analítica de comportamiento. No instalamos ninguna cookie en tu dispositivo al navegar por jcginfotech.net.py.</p>
+        <p>El único dato técnico que se procesa automáticamente es la dirección IP de origen de las solicitudes HTTP, manejada por Netlify (nuestro proveedor de hosting) con fines de seguridad y entrega del contenido, sin que JCG InfraTech acceda a ese registro.</p>
+      </section>
+
+      <!-- 9 -->
+      <section class="legal-section">
+        <h2 data-num="09">Terceros y transferencias internacionales</h2>
+        <p>Los siguientes servicios de terceros participan en el procesamiento técnico del sitio. Ninguno de ellos recibe tus datos con fines propios de marketing:</p>
+        <table class="data-table" aria-label="Terceros que procesan datos técnicos">
+          <thead>
+            <tr>
+              <th>Servicio</th>
+              <th>Función</th>
+              <th>Datos involucrados</th>
+              <th>Sede</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Formspree</strong></td>
+              <td>Procesamiento del formulario de contacto</td>
+              <td>Nombre, email, empresa, mensaje</td>
+              <td>EE.UU.</td>
+            </tr>
+            <tr>
+              <td><strong>Netlify</strong></td>
+              <td>Hosting y entrega del sitio (CDN)</td>
+              <td>IP de origen (logs de acceso)</td>
+              <td>EE.UU.</td>
+            </tr>
+            <tr>
+              <td><strong>Google Fonts</strong></td>
+              <td>Tipografías web</td>
+              <td>IP de origen (carga de fuentes)</td>
+              <td>EE.UU.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Estos proveedores operan bajo sus propias políticas de privacidad y, cuando corresponda, bajo marcos de transferencia internacional reconocidos (cláusulas contractuales estándar).</p>
+      </section>
+
+      <!-- 10 -->
+      <section class="legal-section">
+        <h2 data-num="10">Cambios a esta política</h2>
+        <p>Podemos actualizar esta política cuando cambie la forma en que tratamos tus datos o cuando lo exija la normativa vigente. Publicaremos la nueva versión en esta misma URL con la fecha de actualización visible en el encabezado. Te recomendamos revisarla periódicamente.</p>
+        <p>Los cambios significativos serán comunicados mediante un aviso destacado en la página de inicio del sitio.</p>
+      </section>
+
+      <!-- 11 -->
+      <section class="legal-section">
+        <h2 data-num="11">Autoridad de aplicación y reclamos</h2>
+        <p>Si considerás que el tratamiento de tus datos personales infringe la normativa paraguaya vigente, podés presentar un reclamo ante la autoridad competente en Paraguay. Actualmente la fiscalización de la Ley 1682/2001 corresponde al <strong>Ministerio de Justicia de la República del Paraguay</strong> y al Ministerio Público en los casos que ameriten acción penal.</p>
+        <p>Antes de acudir a la autoridad, te invitamos a contactarnos directamente para resolver cualquier inquietud.</p>
+      </section>
+
+      <!-- 12 -->
+      <section class="legal-section">
+        <h2 data-num="12">Contacto</h2>
+        <p>Para cualquier consulta relacionada con esta política o con el tratamiento de tus datos:</p>
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:jguerrero@jcginfotech.net.py">jguerrero@jcginfotech.net.py</a></li>
+          <li><strong>WhatsApp:</strong> <a href="https://wa.me/595981575856" target="_blank" rel="noopener noreferrer">+595 981 575 856</a></li>
+          <li><strong>Domicilio:</strong> Juan de Salazar y Espinoza 318, Lambaré, Paraguay</li>
+          <li><strong>Horario:</strong> Lunes a viernes, 08:00–18:00</li>
+        </ul>
+      </section>
+
+      <footer class="legal-footer">
+        <p>© 2026 JCG InfraTech — Lambaré, Paraguay</p>
+        <nav class="legal-footer-links" aria-label="Documentos legales">
+          <a href="/privacidad.html">Privacidad</a>
+          <a href="/terminos.html">Términos</a>
+          <a href="/">Volver al sitio</a>
+        </nav>
+      </footer>
+
+    </div>
+  </main>
+
+</body>
+</html>

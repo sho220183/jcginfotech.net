@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Términos y Condiciones de JCG InfraTech — condiciones generales de uso del sitio y de prestación de servicios IT." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://jcginfotech.net.py/terminos.html" />
+  <title>Términos y Condiciones — JCG InfraTech</title>
+
+  <!-- Favicons -->
+  <link rel="icon" href="img/favicon.ico?v=20261020" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg?v=20261020" />
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png?v=20261020" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&family=Space+Mono&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --color-black:   #0a1628;
+      --color-dark:    #0f1e33;
+      --color-panel:   #162440;
+      --color-border:  rgba(0,210,180,.15);
+      --color-cyan:    #00d2b4;
+      --color-white:   #e8edf2;
+      --color-muted:   #9db5cc;
+      --font-display:  'Syne', sans-serif;
+      --font-body:     'DM Sans', sans-serif;
+      --font-mono:     'Space Mono', monospace;
+      --page-padding:  5%;
+      --radius-md:     6px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--color-black);
+      color: var(--color-white);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10,22,40,.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--color-border);
+      padding: 1rem var(--page-padding);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .site-nav__logo {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-white);
+      text-decoration: none;
+      letter-spacing: .02em;
+    }
+
+    .site-nav__logo span { color: var(--color-cyan); }
+
+    .site-nav__back {
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      color: var(--color-cyan);
+      text-decoration: none;
+      letter-spacing: .05em;
+      transition: opacity .2s ease;
+    }
+
+    .site-nav__back:hover { opacity: .7; }
+
+    .legal-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 5rem var(--page-padding) 7rem;
+    }
+
+    .legal-header {
+      border-bottom: 1px solid var(--color-border);
+      padding-bottom: 2.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .legal-tag {
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--color-cyan);
+      display: block;
+      margin-bottom: .9rem;
+    }
+
+    .legal-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 700;
+      color: var(--color-white);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+
+    .legal-meta {
+      font-size: .85rem;
+      color: var(--color-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem 1.4rem;
+    }
+
+    .legal-section { margin-bottom: 3rem; }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--color-white);
+      margin-bottom: .9rem;
+      padding-top: .5rem;
+    }
+
+    h2::before {
+      content: attr(data-num) ' — ';
+      font-family: var(--font-mono);
+      font-size: .72rem;
+      color: var(--color-cyan);
+      letter-spacing: .08em;
+      display: block;
+      margin-bottom: .3rem;
+    }
+
+    p { color: var(--color-muted); margin-bottom: .9rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol { color: var(--color-muted); padding-left: 1.4rem; margin-bottom: .9rem; }
+    li { margin-bottom: .4rem; }
+    strong { color: var(--color-white); font-weight: 500; }
+
+    a {
+      color: var(--color-cyan);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(0,210,180,.3);
+      transition: border-color .2s ease;
+    }
+    a:hover { border-color: var(--color-cyan); }
+
+    .legal-box {
+      background: var(--color-panel);
+      border: 1px solid var(--color-border);
+      border-left: 3px solid var(--color-cyan);
+      border-radius: var(--radius-md);
+      padding: 1.2rem 1.4rem;
+      margin-bottom: 2rem;
+    }
+    .legal-box p { margin-bottom: 0; color: var(--color-white); font-size: .9rem; }
+
+    .legal-footer {
+      margin-top: 5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--color-border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .legal-footer p { font-size: .78rem; color: var(--color-muted); margin: 0; }
+    .legal-footer-links { display: flex; gap: 1.4rem; }
+    .legal-footer-links a { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .04em; }
+  </style>
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Navegación de página legal">
+    <a href="/" class="site-nav__logo">JCG <span>InfraTech</span></a>
+    <a href="/#contacto" class="site-nav__back">← Volver al sitio</a>
+  </nav>
+
+  <main>
+    <div class="legal-wrap">
+
+      <header class="legal-header">
+        <span class="legal-tag">// Legal</span>
+        <h1 class="legal-title">Términos y Condiciones</h1>
+        <div class="legal-meta">
+          <span>Vigente desde: 8 de diciembre de 2026</span>
+          <span>Última actualización: 8 de diciembre de 2026</span>
+          <span>Responsable: JCG InfraTech</span>
+        </div>
+      </header>
+
+      <div class="legal-box">
+        <p>Al usar este sitio web o al contratar nuestros servicios, aceptás las condiciones descriptas a continuación. Este documento está redactado de acuerdo al <strong>Código Civil de la República del Paraguay</strong> (Ley 1183/85), la <strong>Ley 4017/2010</strong> de validez jurídica del documento electrónico y la <strong>Ley 1334/1998</strong> de Defensa del Consumidor y el Usuario.</p>
+      </div>
+
+      <!-- 1 -->
+      <section class="legal-section">
+        <h2 data-num="01">Identificación del prestador</h2>
+        <ul>
+          <li><strong>Denominación:</strong> JCG InfraTech</li>
+          <li><strong>Domicilio:</strong> Juan de Salazar y Espinoza 318, Lambaré, Departamento Central, Paraguay</li>
+          <li><strong>Contacto:</strong> <a href="mailto:jguerrero@jcginfotech.net.py">jguerrero@jcginfotech.net.py</a> — <a href="tel:+595981575856">+595 981 575 856</a></li>
+          <li><strong>Sitio web:</strong> <a href="https://jcginfotech.net.py">jcginfotech.net.py</a></li>
+        </ul>
+      </section>
+
+      <!-- 2 -->
+      <section class="legal-section">
+        <h2 data-num="02">Uso del sitio web</h2>
+        <p>El acceso y uso de este sitio es libre y gratuito. Al navegar por él, aceptás utilizarlo de manera lícita, sin incurrir en conductas contrarias a la ley, la moral o el orden público.</p>
+        <p>Queda prohibido:</p>
+        <ul>
+          <li>Intentar acceder sin autorización a los sistemas o servidores que alojan el sitio.</li>
+          <li>Reproducir, distribuir o modificar el contenido del sitio sin autorización expresa por escrito de JCG InfraTech.</li>
+          <li>Usar el sitio para enviar comunicaciones no solicitadas (spam) o contenido malicioso.</li>
+          <li>Suplantar la identidad de JCG InfraTech o de sus representantes.</li>
+        </ul>
+      </section>
+
+      <!-- 3 -->
+      <section class="legal-section">
+        <h2 data-num="03">Propiedad intelectual</h2>
+        <p>Todos los contenidos publicados en este sitio — textos, diseño, logotipos, imágenes y código fuente — son propiedad de JCG InfraTech o de sus respectivos titulares, y están protegidos por las leyes de propiedad intelectual de la República del Paraguay (<strong>Ley 1328/1998</strong> de Derecho de Autor y Derechos Conexos).</p>
+        <p>Se permite la reproducción parcial de contenidos con fines informativos siempre que se cite la fuente con enlace a <a href="https://jcginfotech.net.py">jcginfotech.net.py</a> y no se use con fines comerciales sin autorización previa.</p>
+      </section>
+
+      <!-- 4 -->
+      <section class="legal-section">
+        <h2 data-num="04">Servicios ofrecidos</h2>
+        <p>JCG InfraTech presta servicios profesionales de consultoría en tecnología de la información, incluyendo pero no limitado a:</p>
+        <ul>
+          <li>Soporte técnico presencial y remoto</li>
+          <li>Diseño, implementación y mantenimiento de redes e infraestructura</li>
+          <li>Instalación y administración de sistemas de CCTV y control de acceso</li>
+          <li>Consultoría en ciberseguridad</li>
+          <li>Migración, virtualización y administración de servicios en la nube</li>
+          <li>Desarrollo de software a medida</li>
+        </ul>
+        <p>Las condiciones particulares de cada servicio (alcance, plazos, precios y garantías) se establecen en propuestas o contratos específicos firmados entre las partes. Este sitio tiene carácter informativo y no constituye una oferta vinculante.</p>
+      </section>
+
+      <!-- 5 -->
+      <section class="legal-section">
+        <h2 data-num="05">Formulario de contacto y comunicaciones</h2>
+        <p>El formulario de contacto disponible en este sitio es un canal de consulta preliminar. Enviar un mensaje <strong>no implica la contratación de ningún servicio</strong> ni genera obligación alguna para ninguna de las partes.</p>
+        <p>JCG InfraTech se compromete a responder las consultas recibidas en un plazo máximo de <strong>24 horas hábiles</strong>. Las comunicaciones realizadas a través del formulario quedan sujetas a nuestra <a href="/privacidad.html">Política de Privacidad</a>.</p>
+      </section>
+
+      <!-- 6 -->
+      <section class="legal-section">
+        <h2 data-num="06">Presupuestos y contratación</h2>
+        <p>Los presupuestos emitidos por JCG InfraTech tienen una vigencia de <strong>15 días corridos</strong> desde su emisión, salvo que se indique expresamente otro plazo.</p>
+        <p>La relación contractual se perfecciona con la firma de la propuesta o contrato de servicio por ambas partes, o mediante aceptación escrita (correo electrónico o mensaje de texto) del presupuesto por parte del cliente.</p>
+        <p>Los precios indicados en presupuestos se expresan en guaraníes (PYG) o dólares estadounidenses (USD) según se detalle en cada caso, y no incluyen el Impuesto al Valor Agregado (IVA) salvo indicación expresa.</p>
+      </section>
+
+      <!-- 7 -->
+      <section class="legal-section">
+        <h2 data-num="07">Responsabilidad y garantías</h2>
+        <p>JCG InfraTech presta sus servicios con diligencia profesional y aplica buenas prácticas de la industria. Sin embargo:</p>
+        <ul>
+          <li>No garantizamos que el sitio web esté disponible de forma ininterrumpida, ya que depende de servicios de terceros (Netlify).</li>
+          <li>La información publicada en el sitio tiene carácter orientativo y puede actualizarse sin previo aviso.</li>
+          <li>No somos responsables de daños que puedan derivarse del uso inadecuado del sitio o de interrupciones ajenas a nuestra voluntad.</li>
+        </ul>
+        <p>Las garantías específicas de cada servicio contratado se detallan en las propuestas o contratos individuales.</p>
+      </section>
+
+      <!-- 8 -->
+      <section class="legal-section">
+        <h2 data-num="08">Confidencialidad</h2>
+        <p>JCG InfraTech trata con estricta confidencialidad toda la información técnica, operativa y comercial del cliente a la que acceda en el marco de la prestación de sus servicios.</p>
+        <p>Esta obligación de confidencialidad se mantiene durante la vigencia del contrato y por un período de <strong>3 años</strong> posteriores a su finalización, salvo acuerdo específico entre las partes.</p>
+      </section>
+
+      <!-- 9 -->
+      <section class="legal-section">
+        <h2 data-num="09">Privacidad de datos</h2>
+        <p>El tratamiento de datos personales se rige por nuestra <a href="/privacidad.html">Política de Privacidad</a>, que forma parte integrante de estos Términos y Condiciones.</p>
+      </section>
+
+      <!-- 10 -->
+      <section class="legal-section">
+        <h2 data-num="10">Modificaciones</h2>
+        <p>JCG InfraTech se reserva el derecho de modificar estos Términos y Condiciones en cualquier momento. Los cambios entrarán en vigor a partir de su publicación en este sitio, con la fecha de actualización indicada en el encabezado.</p>
+        <p>El uso continuado del sitio o de nuestros servicios después de publicada una actualización implica la aceptación de los nuevos términos.</p>
+      </section>
+
+      <!-- 11 -->
+      <section class="legal-section">
+        <h2 data-num="11">Ley aplicable y jurisdicción</h2>
+        <p>Estos Términos y Condiciones se rigen por las leyes de la <strong>República del Paraguay</strong>. Para cualquier controversia que no pueda resolverse de manera amigable, las partes se someten a la jurisdicción de los <strong>tribunales ordinarios de la ciudad de Asunción</strong>, con renuncia expresa a cualquier otro fuero que pudiera corresponder.</p>
+        <p>Antes de iniciar cualquier acción legal, las partes se comprometen a intentar una resolución amigable durante un plazo mínimo de <strong>30 días corridos</strong> desde la notificación fehaciente del conflicto.</p>
+      </section>
+
+      <!-- 12 -->
+      <section class="legal-section">
+        <h2 data-num="12">Contacto</h2>
+        <p>Para consultas relacionadas con estos Términos y Condiciones:</p>
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:jguerrero@jcginfotech.net.py">jguerrero@jcginfotech.net.py</a></li>
+          <li><strong>WhatsApp:</strong> <a href="https://wa.me/595981575856" target="_blank" rel="noopener noreferrer">+595 981 575 856</a></li>
+          <li><strong>Domicilio:</strong> Juan de Salazar y Espinoza 318, Lambaré, Paraguay</li>
+          <li><strong>Horario:</strong> Lunes a viernes, 08:00–18:00</li>
+        </ul>
+      </section>
+
+      <footer class="legal-footer">
+        <p>© 2026 JCG InfraTech — Lambaré, Paraguay</p>
+        <nav class="legal-footer-links" aria-label="Documentos legales">
+          <a href="/privacidad.html">Privacidad</a>
+          <a href="/terminos.html">Términos</a>
+          <a href="/">Volver al sitio</a>
+        </nav>
+      </footer>
+
+    </div>
+  </main>
+
+</body>
+</html>
