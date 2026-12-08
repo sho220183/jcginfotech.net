@@ -839,7 +839,7 @@ body > nav {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   color: var(--brand-muted);
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   align-self: start;
   margin-top: 0.35rem;
 }
@@ -2189,7 +2189,7 @@ body > footer {
 
 .pcase-cat {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: var(--text-xs);  /* 0.72rem ≈ 11.5px — sobre el piso de 11px */
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--color-cyan);
@@ -2197,7 +2197,7 @@ body > footer {
 
 .pcase-year {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: var(--text-xs);  /* 0.72rem ≈ 11.5px */
   color: var(--color-muted);
 }
 
@@ -2235,8 +2235,8 @@ body > footer {
 
 .pcase-label {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.15em;
+  font-size: var(--text-xs);  /* 0.72rem ≈ 11.5px — subido desde 0.62rem (9.9px) */
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--color-cyan);
 }
@@ -2266,8 +2266,8 @@ body > footer {
 
 .pcase-tag {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.06em;
+  font-size: var(--text-xs);  /* 0.72rem ≈ 11.5px — subido desde 0.62rem */
+  letter-spacing: 0.05em;
   color: var(--color-muted);
   background: var(--color-cyan-dim);
   border: 1px solid var(--color-border);
@@ -2282,7 +2282,7 @@ body > footer {
   gap: 0.4rem;
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   color: var(--color-cyan);
   text-decoration: none;
   transition: gap var(--transition-fast), opacity var(--transition-fast);
