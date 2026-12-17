@@ -132,6 +132,14 @@
 
   <a href="#main" class="skip-link">Saltar al contenido</a>
 
+  <!-- Saludo de fin de año: se muestra solo del 18/12/2026 al 15/01/2027 (ver js/main.js, sección 9) -->
+  <aside class="newyear" id="newyear" role="status" aria-live="polite" hidden>
+    <button class="newyear__close" type="button" aria-label="Cerrar saludo">&times;</button>
+    <p class="newyear__title">Cerramos 2026 con gratitud</p>
+    <p class="newyear__text">Gracias por confiar en JCG InfraTech. ¡Feliz Año Nuevo! Deseamos seguir trabajando juntos en 2027.</p>
+  </aside>
+  <canvas class="newyear-fx" id="newyear-fx" aria-hidden="true"></canvas>
+
   <!-- Logo JCG InfraTech (sprite vectorial, hereda color del tema) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>

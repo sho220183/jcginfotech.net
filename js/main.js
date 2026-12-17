@@ -213,4 +213,52 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* ── 9. Saludo de fin de año (activo 18/12/2026 → 15/01/2027, se apaga solo) ── */
+  (function () {
+    const box = document.getElementById('newyear');
+    const cv  = document.getElementById('newyear-fx');
+    if (!box || !cv) return;
+
+    const now   = new Date();
+    const start = new Date(2026, 11, 18);        // 18 dic 2026
+    const end   = new Date(2027, 0, 16);         // hasta el 15 ene 2027 inclusive
+    if (now < start || now >= end) { box.remove(); cv.remove(); return; }
+
+    const KEY = 'jcg_newyear_2026';
+    try { if (localStorage.getItem(KEY)) { box.remove(); cv.remove(); return; } } catch (e) {}
+
+    const dismiss = () => {
+      box.remove(); cv.remove();
+      try { localStorage.setItem(KEY, '1'); } catch (e) {}
+    };
+    box.hidden = false;
+    box.querySelector('.newyear__close').addEventListener('click', dismiss);
+
+    // Confeti breve (≈4 s), omitido si el usuario pide menos movimiento
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ctx = cv.getContext('2d');
+    const colors = ['#00d2b4', '#ffffff', '#5eead4', '#94a3b8'];
+    let W = 0, H = 0;
+    const size = () => { W = cv.width = innerWidth; H = cv.height = innerHeight; };
+    size();
+    const parts = Array.from({ length: 70 }, () => ({
+      x: Math.random() * W, y: -Math.random() * H * 0.5,
+      r: 2 + Math.random() * 3, vy: 1.2 + Math.random() * 2.2,
+      vx: (Math.random() - 0.5) * 1.2, c: colors[(Math.random() * colors.length) | 0]
+    }));
+    const t0 = performance.now();
+    (function frame(t) {
+      const el = t - t0;
+      if (el > 4000 || !cv.isConnected) { cv.remove(); return; }
+      ctx.clearRect(0, 0, W, H);
+      ctx.globalAlpha = Math.min(1, (4000 - el) / 800);
+      parts.forEach(p => {
+        p.x += p.vx; p.y += p.vy;
+        ctx.fillStyle = p.c;
+        ctx.fillRect(p.x, p.y, p.r, p.r);
+      });
+      requestAnimationFrame(frame);
+    })(t0);
+  })();
+
 });
